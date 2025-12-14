@@ -1,0 +1,7 @@
+#EJERCICIO 1 FOR
+palabra = input("ingrese una palabra: ")
+numero = int(input("ingrese un numero: "))
+
+for i in range (numero) :
+    print(palabra)
+    

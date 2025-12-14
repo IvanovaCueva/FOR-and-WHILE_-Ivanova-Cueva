@@ -1,0 +1,8 @@
+#EJERCICIO 2 WHILE
+numero = int(input("Ingrese un número: "))
+
+while numero <= 42:
+    numero = int(input("Ingrese un número mayor a 42: "))
+
+print("Correcto, el número es mayor a 42")
+

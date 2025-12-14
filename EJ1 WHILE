@@ -1,0 +1,10 @@
+#EJERCICIO 1 WHILE
+objetivo = float(input("Ingrese la cantidad que desea ahorrar: "))
+ahorro = 0
+
+while ahorro < objetivo:
+    monto = float(input("Ingrese un monto a ahorrar: "))
+    ahorro += monto
+
+print("Objetivo alcanzado. Total ahorrado:", ahorro)
+
